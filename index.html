@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portfolio - AHS</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  <header>
+    <h1>Alejandro Hidalgo Sánchez</h1>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+      <a href="doc/Currículum_Alejandro_Hidalgo_Sanchez.pdf" target="_blank">📄 Ver CV</a>
+    </nav>
+  </header>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Soy diseñador de paginas web. Me apasiona todo lo que tenga que ver relacionado con la informatica ya sea programar, "cacharrear" y ayudar a cualquier persona que necesite una ayuda en este mundillo. Todavia se que tengo mucho que aprender, pero tengo una buena actitud y voy a por todo</p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos destacados</h2>
+    <div class="grid">
+      <div class="proyecto">
+        <img src="img/proyecto1.jpg" alt="Proyecto 1">
+        <h3>DentalCare</h3>
+        <p>Descripción breve del proyecto.</p>
+      </div>
+    <div class="proyecto" onclick="toggleInfo(this)">
+    <img src="img/proyecto1.jpg" alt="Proyecto 1">
+    <h3>DentalCare</h3>
+    <p class="breve">Descripción breve del proyecto.</p>
+
+    <!-- Información extra oculta por defecto -->
+    <div class="info-extra">
+        <p>Descripción más detallada, tecnologías usadas, enlaces, etc.</p>
+        <a href="http://dentalcare.scienceontheweb.net/" target="_blank">Ver proyecto en vivo</a>
+    </div>
+    </div>
+
+
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>📧 <a href="https://mail.google.com/mail/?view=cm&to=ahidsan935@g.educaand.es" target="_blank">
+  Enviar correo
+</a>
+ahidsan935@g.educaand.es</a></p>
+    <p>🔗 <a href="https://www.instagram.com/alesfrito" target="_blank">Instagram</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Alejandro Hidalgo. Todos los derechos reservados.</p>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
