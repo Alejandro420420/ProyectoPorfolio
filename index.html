@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Portfolio - AHS</title>
   <link rel="stylesheet" href="css.css">
 </head>
+
 <body>
   <header>
     <h1>Alejandro Hidalgo Sánchez</h1>
     <nav>
-      <a href="#sobre-mi">Sobre mí</a>
+      <a href="sobremi.html">Sobre mí</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
       <a href="doc/Currículum_Alejandro_Hidalgo_Sanchez.pdf" target="_blank">📄 Ver CV</a>
@@ -19,27 +21,38 @@
 
   <section id="sobre-mi">
     <h2>Sobre mí</h2>
-    <p>Soy diseñador de paginas web. Me apasiona todo lo que tenga que ver relacionado con la informatica ya sea programar, "cacharrear" y ayudar a cualquier persona que necesite una ayuda en este mundillo. Todavia se que tengo mucho que aprender, pero tengo una buena actitud y voy a por todo</p>
+    <p>Soy diseñador de paginas web. Me apasiona todo lo que tenga que ver relacionado con la informatica ya sea
+      programar, "cacharrear" y ayudar a cualquier persona que necesite una ayuda en este mundillo. Todavia se que tengo
+      mucho que aprender, pero tengo una buena actitud y voy a por todo</p>
+      <a href="sobremi.html" class="ver-mas">Ver más...</a>
   </section>
 
   <section id="proyectos">
     <h2>Proyectos destacados</h2>
     <div class="grid">
-      <div class="proyecto">
-        <img src="img/proyecto1.jpg" alt="Proyecto 1">
-        <h3>DentalCare</h3>
-        <p>Descripción breve del proyecto.</p>
-      </div>
-    <div class="proyecto" onclick="toggleInfo(this)">
-    <img src="img/proyecto1.jpg" alt="Proyecto 1">
-    <h3>DentalCare</h3>
-    <p class="breve">Descripción breve del proyecto.</p>
 
-    <!-- Información extra oculta por defecto -->
-    <div class="info-extra">
-        <p>Descripción más detallada, tecnologías usadas, enlaces, etc.</p>
-        <a href="http://dentalcare.scienceontheweb.net/" target="_blank">Ver proyecto en vivo</a>
+      <div class="proyecto" onclick="mostrarInfo()">
+      <img src="img/campmuay.jpg" alt="Proyecto 1">
+      <h3>Camp Muay</h3>
+      <p class="breve">Gimnasio de Artes Marciales</p>
+
+      <div class="info-extra">
+        <p>Esta página es un proyecto personal, ya que es al gimnasio al que voy y no tienen ninguna página. Pensé que para la gente nueva como yo al principio le hubiera venido bien esta página.</p>
+        <a href="https://dentalcare123.page.gd/" target="_blank">Ver proyecto en vivo</a>
+      </div>
     </div>
+
+    <div class="proyecto" onclick="mostrarInfo()">
+      <img src="img/proyecto2.jpg" alt="Proyecto 2">
+      <h3>DentalCare</h3>
+      <p class="breve">Clínica Odontológica</p>
+
+      <div class="info-extra">
+        <p>Es una página creada para una persona conocida, la cual necesitaba una ayuda para crear su página web para un proyecto de grado.</p>
+        <a href="https://dentalcare123.page.gd/" target="_blank">Ver proyecto en vivo</a>
+      </div>
+    </div>
+
     </div>
 
 
@@ -49,9 +62,9 @@
   <section id="contacto">
     <h2>Contacto</h2>
     <p>📧 <a href="https://mail.google.com/mail/?view=cm&to=ahidsan935@g.educaand.es" target="_blank">
-  Enviar correo
-</a>
-ahidsan935@g.educaand.es</a></p>
+        Enviar correo
+      </a>
+      ahidsan935@g.educaand.es</a></p>
     <p>🔗 <a href="https://www.instagram.com/alesfrito" target="_blank">Instagram</a></p>
   </section>
 
@@ -61,4 +74,5 @@ ahidsan935@g.educaand.es</a></p>
   <script src="script.js"></script>
 
 </body>
+
 </html>
