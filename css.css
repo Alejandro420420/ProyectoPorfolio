@@ -1,4 +1,3 @@
-/* ===== Tipografía y Reset básico ===== */
 * {
   margin: 0;
   padding: 0;
@@ -17,7 +16,6 @@ a {
   color: inherit;
 }
 
-/* ===== Header ===== */
 header {
   position: sticky;
   top: 0;
@@ -44,11 +42,10 @@ nav a {
 }
 
 nav a:hover {
-  color: #facc15; /* amarillo suave de hover */
+  color: #facc15; 
   transform: scale(1.05);
 }
 
-/* ===== Secciones ===== */
 section {
   padding: 5rem 2rem;
   max-width: 1000px;
@@ -72,14 +69,12 @@ section h2::after {
   border-radius: 2px;
 }
 
-/* ===== Sobre mí ===== */
 #sobre-mi p {
   font-size: 1.1rem;
   color: #4b5563;
   max-width: 700px;
 }
 
-/* ===== Grid de proyectos ===== */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -116,7 +111,6 @@ section h2::after {
   font-size: 1rem;
 }
 
-/* ===== Contacto ===== */
 #contacto p, #contacto a {
   font-size: 1.1rem;
   margin-bottom: 0.5rem;
@@ -128,10 +122,8 @@ section h2::after {
 }
 
 #contacto a:hover {
-  color: #f59e0b; /* naranja de hover */
-}
+  color: #f59e0b; }
 
-/* ===== Botón CV ===== */
 a[href$=".pdf"] {
   display: inline-block;
   background: #3b82f6;
@@ -149,7 +141,6 @@ a[href$=".pdf"]:hover {
   box-shadow: 0 6px 12px rgba(0,0,0,0.1);
 }
 
-/* ===== Footer ===== */
 footer {
   background: #1f2937;
   color: #9ca3af;
@@ -159,7 +150,6 @@ footer {
   font-size: 0.9rem;
 }
 
-/* ===== Responsivo ===== */
 @media (max-width: 768px) {
   header {
     flex-direction: column;
@@ -190,10 +180,123 @@ footer {
   overflow: hidden;
   transition: max-height 0.5s ease, padding 0.5s ease;
   padding: 0 1rem;
+  border-top: 1px solid transparent;
 }
 
 .proyecto.expandido .info-extra {
-  max-height: 500px; /* Ajusta según la cantidad de contenido */
+  max-height: 500px; 
   padding: 1rem;
   border-top: 1px solid #e5e7eb;
+}
+.seccion-imagen {
+  padding: 5rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.seccion-imagen .contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.seccion-imagen img {
+  width: 45%;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+.seccion-imagen .texto {
+  width: 50%;
+}
+
+.seccion-imagen .texto h2 {
+  margin-bottom: 1rem;
+  color: #1f2937;
+  font-size: 1.8rem;
+}
+
+.seccion-imagen .texto p {
+  color: #4b5563;
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+.texto-derecha .contenido {
+  flex-direction: row;
+}
+
+.texto-izquierda .contenido {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+  .seccion-imagen .contenido {
+    flex-direction: column !important;
+  }
+
+  .seccion-imagen img, 
+  .seccion-imagen .texto {
+    width: 100%;
+  }
+}
+
+#conocimientos {
+  padding: 5rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+#conocimientos h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+#conocimientos .intro {
+  color: #4b5563;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+  align-items: center;
+}
+
+.skill {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 150px;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.skill img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 0.8rem;
+}
+
+.skill p {
+  font-weight: 600;
+  color: #1f2937;
 }

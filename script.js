@@ -15,6 +15,8 @@ window.onclick = function(event) {
     }
   });
 }
-function toggleInfo(element) {
-  element.classList.toggle("expandido");
+function mostrarInfo() {
+  document.querySelectorAll('.proyecto').forEach(proyecto => {
+    proyecto.classList.add('expandido');
+  });
 }
